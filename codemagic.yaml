@@ -6,8 +6,8 @@ workflows:
     environment:
       xcode: latest
     scripts:
-      - name: 安装Tuist
-        script: curl -Ls https://install.tuist.io | bash
+      - name: brew安装Tuist
+        script: brew install tuist
       - name: Tuist生成Xcode工程
         script: tuist generate
       - name: 打包归档导出IPA
