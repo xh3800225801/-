@@ -11,3 +11,5 @@ targets:
       - WebShellView.swift
     info:
       path: Info.plist
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.xiaohao.editor
