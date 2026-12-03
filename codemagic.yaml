@@ -6,7 +6,11 @@ workflows:
     environment:
       xcode: latest
     scripts:
-      - name: 打包IPA
+      - name: 安装Tuist
+        script: curl -Ls https://install.tuist.io | bash
+      - name: Tuist生成Xcode工程
+        script: tuist generate
+      - name: 打包归档导出IPA
         script: |
           xcodebuild -scheme 小昊编辑器 -configuration Release clean archive -archivePath build/app.xcarchive
           xcodebuild -exportArchive -archivePath build/app.xcarchive -exportOptionsPlist exportOptions.plist -exportPath build
