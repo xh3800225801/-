@@ -1,37 +1,13 @@
-name: Reloc
-options:
-  bundleIdPrefix: dev.reloc
-  deploymentTarget:
-    iOS: "15.0"
-  createIntermediateGroups: true
-
+name: 小昊编辑器
 targets:
-  Reloc:
+  小昊编辑器:
     type: application
     platform: iOS
+    deploymentTarget: "15.0"
     sources:
-      - path: Reloc
+      - LiveEditor.swift
+      - PhotoSaver.swift
+      - RelocApp.swift
+      - WebShellView.swift
     info:
-      path: Reloc/Info.plist
-      properties:
-        CFBundleDisplayName: Lens
-        UILaunchScreen: {}
-        UISupportedInterfaceOrientations:
-          - UIInterfaceOrientationPortrait
-        NSPhotoLibraryAddUsageDescription: 把处理好的照片和实况保存到你的相册
-        NSPhotoLibraryUsageDescription: 选择相册里的照片进行参数处理
-        NSCameraUsageDescription: 直接拍摄照片进行参数处理
-        NSMicrophoneUsageDescription: 录制带声音的实况视频
-        NSAppTransportSecurity:
-          NSAllowsArbitraryLoads: true
-          NSAllowsArbitraryLoadsInWebContent: true
-    settings:
-      base:
-        PRODUCT_BUNDLE_IDENTIFIER: dev.reloc.lens
-        MARKETING_VERSION: "1.0.0"
-        CURRENT_PROJECT_VERSION: "1"
-        SWIFT_VERSION: "5.0"
-        TARGETED_DEVICE_FAMILY: "1"
-        GENERATE_INFOPLIST_FILE: NO
-        CODE_SIGN_STYLE: Automatic
-        DEVELOPMENT_TEAM: ""
+      path: Info.plist
